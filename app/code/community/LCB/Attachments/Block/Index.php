@@ -46,7 +46,7 @@ class LCB_Attachments_Block_Index extends Mage_Core_Block_Template
         }
 
         if (empty($photoIds)) {
-            $products->getSelect()->order('RAND()');
+            $products->getSelect()->order(new Zend_Db_Expr('RAND()'));
             $products->getSelect()->limit(16);
         }
 

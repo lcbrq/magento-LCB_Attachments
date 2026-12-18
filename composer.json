@@ -1,8 +1,9 @@
 {
     "name": "lcbrq/magento-lcb_attachments",
-    "version": "1.4.0",
-    "description": "Magento attachments plugin with attachment type, multistore and visibility groups support",
     "type": "magento-module",
+    "version": "1.5.0",
+    "description": "Magento 1 / OpenMage attachments plugin with attachment type, multistore and visibility groups support",
+    "keywords": ["magento", "openmage", "mahocommerce"],
     "authors": [
         {
             "name": "Silpion Tomasz Gregorczyk",
